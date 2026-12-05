@@ -48,6 +48,9 @@ Projects within Noggin Labs include:
 | Project | Focus |
 |---|---|
 | **Noggimigo** | A small-model tutoring research project investigating reasoning diagnosis, misconception localization, and Socratic tutoring. |
+| **RADIANT**   | A research software project investigating whether AI tutoring systems diagnose mathematical reasoning from students' intermediate work, rather than relying only on final answers. |
+
+
 
 ### Research directions
 
